@@ -10,7 +10,7 @@ Som en användare vill jag att man enkelt kan se bilder och beskriving om djuret
 
 För mig som som har svårt att hitta på kattnamn vill jag kunna "merga" två kattnamn.
 
-Som en användare vill jag ... så att ...
+Som en användare vill jag ha hemleverans  så att  kunna lägga ner mycket tid på att handla själv
 
 Som en användare vill jag ... så att ... Testar bara att skriva...
 
