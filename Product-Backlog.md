@@ -6,6 +6,10 @@ Jag som användare vill lätt kunna se hur min katt kommer att se ut efter parni
 
 Som en användare vill jag kunna lägga till varor i en varukorg för att kunna genomföra mitt köp.
 
+Som en användare vill jag att man enkelt kan se bilder och beskriving om djuret så att man vet vilket djur man köper
+
+Som en användare vill jag ... så att ...
+
 Som en användare vill jag ... så att ...
 
 # Sprint 2
