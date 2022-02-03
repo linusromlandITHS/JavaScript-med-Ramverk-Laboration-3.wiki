@@ -8,6 +8,8 @@ Som en användare vill jag kunna lägga till varor i en varukorg för att kunna 
 
 Som en användare vill jag att man enkelt kan se bilder och beskriving om djuret så att man vet vilket djur man köper
 
+För mig som som har svårt att hitta på kattnamn vill jag kunna "merga" två kattnamn.
+
 Som en användare vill jag ... så att ...
 
 Som en användare vill jag ... så att ... Testar bara att skriva...
