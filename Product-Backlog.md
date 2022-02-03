@@ -1,5 +1,7 @@
 # Sprint 1
 
+Som en användare vill jag kunna se produkterna som finns att köpa så att jag välja vad jag vill ha.
+
 Som en användare vill jag kunna lägga till varor i en varukorg för att kunna genomföra mitt köp.
 
 Som en användare vill jag kunna navigera mellan olika sorters djur så att enkelt att hitta det man vill.
