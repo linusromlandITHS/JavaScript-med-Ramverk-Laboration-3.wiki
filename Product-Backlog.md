@@ -4,7 +4,7 @@ Som en användare vill jag kunna navigera mellan olika sorters djur så att enke
 
 Jag som användare vill lätt kunna se hur min katt kommer att se ut efter parningsprocessen.
 
-Som en användare vill jag kunna lägga till varor i en varukorg för att genomföra mitt köp.
+Som en användare vill jag kunna lägga till varor i en varukorg för att kunna genomföra mitt köp.
 
 Som en användare vill jag ... så att ...
 
