@@ -5,6 +5,7 @@ Sidor som skall finnas i vue-router:
 - En produkt (Visar info om ex. en katt)
 - Varukorg (Visar allt som ligger i varukorgen)
 - Handla (Checkout med leveransval etc.)
+- Kontakt 
 
 - NAVBAR, tillgänglig, ligger på App.vue
 
