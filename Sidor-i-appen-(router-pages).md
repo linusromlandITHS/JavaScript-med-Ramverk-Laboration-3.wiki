@@ -10,5 +10,8 @@ Sidor som skall finnas i vue-router:
 
 -- Hem
 -- Sök produkt
+---------------------------------------------
+Annan komponent visar:
 -- Varukorgen (inte i navbaren)
 -- Kassan
+--
