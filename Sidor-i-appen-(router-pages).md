@@ -1,7 +1,7 @@
 Sidor som skall finnas i vue-router:
 
 - Hem (Welcome Page)
-- Produkter (Visar flera produkter, alla eller kategori)
+- Produkter (Visar flera produkter, alla eller kategori) - består av ngn typ av listning av "cards"
 - En produkt (Visar info om ex. en katt)
 - Varukorg (Visar allt som ligger i varukorgen)
 - Handla (Checkout med leveransval etc.)
