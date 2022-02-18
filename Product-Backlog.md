@@ -22,3 +22,5 @@ Jag som användare vill enkelt kunna söka bland varor så att jag enkelt kan hi
 Jag som användare vill få någon visuell input när jag lägger något i varukorgen så att jag ser att något händer.
 
 Jag som användare vill kunna använda rabattkoder så att jag kan spara pengar.
+
+Jag som användare vill kunna knapp för att ta sig upp till toppen för att inte behöva scrolla så mycket
