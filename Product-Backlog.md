@@ -20,3 +20,5 @@ För mig som som har svårt att hitta på kattnamn vill jag kunna "merga" två k
 Jag som användare vill enkelt kunna söka bland varor så att jag enkelt kan hitta det jag söker.
 
 Jag som användare vill få någon visuell input när jag lägger något i varukorgen så att jag ser att något händer.
+
+Jag som användare vill kunna använda rabattkoder så att jag kan spara pengar
