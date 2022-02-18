@@ -18,3 +18,5 @@ Jag som användare vill lätt kunna se hur min katt kommer att se ut efter parni
 För mig som som har svårt att hitta på kattnamn vill jag kunna "merga" två kattnamn.
 
 Jag som användare vill enkelt kunna söka bland varor så att jag enkelt kan hitta det jag söker.
+
+Jag som användare vill få någon visuell input så att jag ser när jag lägger något i varukorgen.
